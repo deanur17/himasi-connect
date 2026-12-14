@@ -88,7 +88,7 @@ Koneksi internet diperlukan untuk memuat jQuery. Jangan membuka `index.html` lan
 
 ## Tautan
 
-- **Website:** [ISI TAUTAN GITHUB PAGES]
+- **Website:** [https://deanur17.github.io/himasi-connect/](https://deanur17.github.io/himasi-connect/)]
 - **Video tutorial:** [https://youtu.be/aWbhahnjuqs](https://youtu.be/aWbhahnjuqs)
 
 ## Screenshot
