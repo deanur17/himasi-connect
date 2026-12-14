@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website resmi pendaftaran anggota HIMASI.">
+    <title>HIMASI CONNECT | Pendaftaran Anggota</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript Project -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER DAN NAVIGASI -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#beranda" class="brand">
+               <div class="brand-logo">
+    <img src="assets/logohima.png" alt="Logo HIMASI">
+</div>
+                <div>
+                    <strong>HIMASI</strong>
+                    <span>CONNECT</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#beranda">Beranda</a>
+                <a href="#tentang">Tentang</a>
+                <a href="#kegiatan">Kegiatan</a>
+                <a href="#persyaratan">Persyaratan</a>
+                <a href="#anggota">Anggota</a>
+                <a href="#pendaftaran" class="nav-button">Daftar Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO / HALAMAN UTAMA -->
+        <section class="hero" id="beranda">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">HIMPUNAN MAHASISWA SISTEM INFORMASI</span>
+
+                    <h1>
+                        Bersama HIMASI,<br>
+                        <span>Wujudkan Potensi</span><br>
+                        dan Prestasimu.
+                    </h1>
+
+                    <p>
+                        Saatnya mengembangkan kemampuan, memperluas relasi,
+                        dan mendapatkan pengalaman organisasi bersama
+                        keluarga besar HIMASI.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#pendaftaran" class="btn btn-primary">
+                            Gabung Sekarang →
+                        </a>
+
+                        <a href="#tentang" class="btn btn-outline">
+                            Pelajari Lebih Lanjut
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✦</span> Bertumbuh, Berkolaborasi, Berprestasi.
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="assets/hero-organisasi.png"
+                         alt="Kegiatan mahasiswa dalam organisasi">
+                    <div class="image-caption">
+                        <strong>Grow Together</strong>
+                        <span>Be Part of Our Community</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INFORMASI SINGKAT -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+
+                <div class="stat-item">
+                    <h2>01</h2>
+                    <p>Organisasi Mahasiswa</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>03</h2>
+                    <p>Bidang Pengembangan</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>100%</h2>
+                    <p>Semangat Kolaborasi</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2>∞</h2>
+                    <p>Peluang Berkembang</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TENTANG ORGANISASI -->
+        <section class="section" id="tentang">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img src="assets/kegiatan-1.jpg"
+                         alt="Mahasiswa mengikuti kegiatan organisasi">
+                    <div class="about-label">
+                        <strong>One Family</strong>
+                        <span>One Purpose</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">TENTANG KAMI</span>
+                    <h2>Mengenal HIMASI Lebih Dekat</h2>
+
+                    <p>
+                        HIMASI merupakan singkatan dari Himpunan Mahasiswa
+                        Sistem Informasi, sebuah organisasi kemahasiswaan
+                        yang menjadi wadah bagi mahasiswa untuk belajar,
+                        berkolaborasi, dan mengembangkan potensi diri.
+                    </p>
+
+                    <h3>Visi</h3>
+                    <p>
+                        Menjadi wadah pengembangan mahasiswa Sistem Informasi
+                        yang aktif, kreatif, berintegritas, dan inovatif.
+                    </p>
+
+                    <h3>Misi</h3>
+                    <ul class="mission-list">
+                        <li>Meningkatkan kemampuan akademik dan nonakademik.</li>
+                        <li>Membangun solidaritas antar mahasiswa.</li>
+                        <li>Mengembangkan kreativitas dan keterampilan digital.</li>
+                        <li>Menyelenggarakan kegiatan yang bermanfaat.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KEGIATAN ORGANISASI -->
+        <section class="section section-light" id="kegiatan">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">AKTIVITAS KAMI</span>
+                    <h2>Kegiatan dan Pengembangan</h2>
+                    <p>
+                        Berbagai kegiatan positif untuk menambah pengalaman
+                        dan mengembangkan kemampuan mahasiswa.
+                    </p>
+                </div>
+
+                <div class="activity-grid">
+
+                    <article class="activity-card">
+                        <img src="assets/kegiatan-1.jpg"
+                             alt="Diskusi dan rapat mahasiswa">
+                        <div class="activity-info">
+                            <span>01 / KOLABORASI</span>
+                            <h3>Diskusi dan Rapat</h3>
+                            <p>
+                                Membangun komunikasi, kerja sama,
+                                dan kemampuan menyampaikan pendapat.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="activity-card">
+                        <img src="assets/kegiatan-2.jpg"
+                             alt="Seminar mahasiswa">
+                        <div class="activity-info">
+                            <span>02 / PENGEMBANGAN</span>
+                            <h3>Seminar dan Pelatihan</h3>
+                            <p>
+                                Menambah pengetahuan dan meningkatkan
+                                keterampilan di bidang teknologi.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSYARATAN -->
+        <section class="section" id="persyaratan">
+            <div class="container requirement-grid">
+
+                <div>
+                    <span class="eyebrow">PENDAFTARAN ANGGOTA</span>
+                    <h2>Persyaratan Bergabung</h2>
+                    <p class="section-description">
+                        Sebelum melakukan pendaftaran, pastikan kamu
+                        sudah memenuhi persyaratan berikut.
+                    </p>
+                </div>
+
+                <div class="requirement-list">
+                    <div class="requirement-item">
+                        <span>01</span>
+                        <p>Mahasiswa aktif Program Studi Sistem Informasi.</p>
+                    </div>
+
+                    <div class="requirement-item">
+                        <span>02</span>
+                        <p>Memiliki semangat belajar dan berorganisasi.</p>
+                    </div>
+
+                    <div class="requirement-item">
+                        <span>03</span>
+                        <p>Bersedia mengikuti kegiatan organisasi.</p>
+                    </div>
+
+                    <div class="requirement-item">
+                        <span>04</span>
+                        <p>Mengisi formulir pendaftaran dengan lengkap.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FORMULIR PENDAFTARAN -->
+        <section class="section registration-section" id="pendaftaran">
+            <div class="container registration-grid">
+
+                <div class="registration-info">
+                    <span class="eyebrow">LET'S JOIN US</span>
+                    <h2>Mulai Perjalananmu Bersama HIMASI!</h2>
+                    <p>
+                        Isi formulir pendaftaran dengan data yang benar.
+                        Data yang berhasil dikirim akan masuk ke daftar
+                        anggota pada website ini.
+                    </p>
+
+                    <div class="contact-box">
+                        <span>✦</span>
+                        <div>
+                            <strong>Kesempatan untuk Berkembang</strong>
+                            <p>Belajar dan tumbuh bersama mahasiswa lainnya.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <div class="form-heading">
+                        <h3>Formulir Anggota Baru</h3>
+                        <p>Lengkapi informasi di bawah ini.</p>
+                    </div>
+
+                    <div id="notification" class="notification"
+                         role="alert" aria-live="polite"></div>
+
+                    <form id="registrationForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap <span>*</span></label>
+                            <input type="text" id="nama"
+                                   placeholder="Masukkan nama lengkap"
+                                   maxlength="60" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nim">NIM <span>*</span></label>
+                            <input type="text" id="nim"
+                                   placeholder="Masukkan NIM"
+                                   inputmode="numeric"
+                                   maxlength="15" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span>*</span></label>
+                            <input type="email" id="email"
+                                   placeholder="nama@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telepon">Nomor HP <span>*</span></label>
+                            <input type="tel" id="telepon"
+                                   placeholder="08xxxxxxxxxx"
+                                   maxlength="15" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="jenisKelamin">Jenis Kelamin <span>*</span></label>
+                            <select id="jenisKelamin" required>
+                                <option value="">Pilih jenis kelamin</option>
+                                <option value="Laki-laki">Laki-laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="divisi">Pilihan Divisi <span>*</span></label>
+                            <select id="divisi" required>
+                                <option value="">Pilih divisi</option>
+                                <option value="Pendidikan dan Keilmuan">
+                                    Pendidikan dan Keilmuan
+                                </option>
+                                <option value="Komunikasi dan Informasi">
+                                    Komunikasi dan Informasi
+                                </option>
+                                <option value="Minat dan Bakat">
+                                    Minat dan Bakat
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="alasan">Alasan Bergabung <span>*</span></label>
+                            <textarea id="alasan" rows="4"
+                                      maxlength="300"
+                                      placeholder="Ceritakan alasan kamu ingin bergabung..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Kirim Pendaftaran →
+                        </button>
+
+                        <p class="form-footnote">
+                            * Pastikan semua data sudah benar sebelum dikirim.
+                        </p>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DAFTAR ANGGOTA -->
+        <section class="section" id="anggota">
+            <div class="container">
+
+                <div class="member-heading">
+                    <div>
+                        <span class="eyebrow">DATA PENDAFTAR</span>
+                        <h2>Daftar Anggota HIMASI</h2>
+                        <p>Data pendaftar yang tersimpan pada browser.</p>
+                    </div>
+
+                    <div class="member-count">
+                        <strong id="totalAnggota">0</strong>
+                        <span>Total Anggota</span>
+                    </div>
+                </div>
+
+                <div class="table-toolbar">
+                    <div class="search-group">
+                        <input type="text" id="searchMember"
+                               placeholder="Cari nama atau NIM anggota..."
+                               aria-label="Cari nama atau NIM anggota">
+
+                        <button type="button" class="btn btn-primary"
+                                id="searchButton">
+                            Cari
+                        </button>
+                    </div>
+
+                    <button type="button" class="btn btn-outline-dark"
+                            id="toggleTable">
+                        Sembunyikan Data
+                    </button>
+                </div>
+
+                <div id="tableWrapper" class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Nama</th>
+                                <th>NIM</th>
+                                <th>Email</th>
+                                <th>Divisi</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="memberTable">
+                        </tbody>
+                    </table>
+
+                    <p id="emptyMessage" class="empty-message">
+                        Belum ada anggota yang terdaftar.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DATA JSON DARI AJAX -->
+        <section class="section section-light" id="informasi-json">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">DATA ORGANISASI</span>
+                    <h2>Informasi Divisi HIMASI</h2>
+                    <p>
+                        Data divisi dimuat dari file JSON menggunakan AJAX.
+                    </p>
+                </div>
+
+                <div class="ajax-status" id="ajaxStatus" aria-live="polite">
+                    Memuat data divisi...
+                </div>
+
+                <div class="division-grid" id="divisionContainer">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#beranda" class="brand footer-brand">
+                    <div class="brand-logo">
+                         <img src="assets/logohima.png" alt="Logo HIMASI">
+                    </div>
+                    <div>
+                        <strong>HIMASI</strong>
+                        <span>CONNECT</span>
+                    </div>
+                </a>
+
+                <p>
+                    Wadah kolaborasi, kreativitas, dan pengembangan
+                    potensi mahasiswa Sistem Informasi.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Menu</h3>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#kegiatan">Kegiatan</a>
+                <a href="#persyaratan">Persyaratan</a>
+                <a href="#pendaftaran">Pendaftaran</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Informasi</h3>
+                <p>Universitas Pamulang</p>
+                <p>Kampus Serang</p>
+                <p>Program Studi Sistem Informasi</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HIMASI CONNECT. Website Project UAS Pemrograman Web 1.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

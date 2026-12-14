@@ -1,0 +1,20 @@
+
+{
+    "divisi": [
+        {
+            "nama": "Pendidikan dan Keilmuan",
+            "ikon": "📚",
+            "deskripsi": "Mengembangkan wawasan akademik, pengetahuan, dan kemampuan mahasiswa melalui kegiatan edukatif."
+        },
+        {
+            "nama": "Komunikasi dan Informasi",
+            "ikon": "📢",
+            "deskripsi": "Mengelola informasi organisasi, publikasi kegiatan, serta membangun komunikasi yang baik."
+        },
+        {
+            "nama": "Minat dan Bakat",
+            "ikon": "🎨",
+            "deskripsi": "Menjadi wadah bagi mahasiswa untuk mengembangkan kreativitas, bakat, dan potensi diri."
+        }
+    ]
+}
