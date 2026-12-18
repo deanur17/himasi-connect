@@ -76,13 +76,9 @@ Data anggota disimpan di `localStorage` sebagai simulasi, tanpa database atau ba
 
 ## Cara Menjalankan
 
-1. Clone repository ini, ganti `URL-REPOSITORY` dengan tautan repository:
-   ```bash
-   git clone URL-REPOSITORY
-   ```
-2. Buka folder proyek di Visual Studio Code.
-3. Pasang ekstensi **Live Server**.
-4. Klik kanan `index.html`, lalu pilih **Open with Live Server**.
+1. Buka folder proyek di Visual Studio Code.
+2. Pasang ekstensi **Live Server**.
+3. Klik kanan `index.html`, lalu pilih **Open with Live Server**.
 
 Koneksi internet diperlukan untuk memuat jQuery. Jangan membuka `index.html` langsung dengan klik ganda, karena data JSON bisa gagal dimuat.
 
